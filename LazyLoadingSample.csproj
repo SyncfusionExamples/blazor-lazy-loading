@@ -10,11 +10,11 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.0" />
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="10.0.0" PrivateAssets="all" />
-    <PackageReference Include="Syncfusion.Blazor.Buttons" Version="35.1.41" />
-    <PackageReference Include="Syncfusion.Blazor.Calendars" Version="35.1.41" />
-    <PackageReference Include="Syncfusion.Blazor.DropDowns" Version="35.1.41" />
-    <PackageReference Include="Syncfusion.Blazor.Grid" Version="35.1.41" />
-    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.1.41" />
+    <PackageReference Include="Syncfusion.Blazor.Buttons" Version="35.2.13" />
+    <PackageReference Include="Syncfusion.Blazor.Calendars" Version="35.2.13" />
+    <PackageReference Include="Syncfusion.Blazor.DropDowns" Version="35.2.13" />
+    <PackageReference Include="Syncfusion.Blazor.Grid" Version="35.2.13" />
+    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.2.13" />
   </ItemGroup>
 
 </Project>
